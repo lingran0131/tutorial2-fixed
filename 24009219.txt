@@ -1,1 +1,2 @@
-完成时间: Sun Sep 28 12:08:58     2025
+修复后的GitHub仓库URL: https://github.com/lingran0131/tutorial2-fixed.git
+完成时间: Sun Sep 28 14:12:14     2025
